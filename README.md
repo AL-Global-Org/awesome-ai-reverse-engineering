@@ -128,17 +128,17 @@ Awesome AI Reverse Engineering 收集 AI 辅助逆向工具，覆盖 JavaScript 
 
 | 项目 | 用途 | 更新 | Stars |
 | :--- | :--- | :--- | :---: |
-| **[jshookmcp](https://github.com/vmoranv/jshookmcp)**<br><sub>MCP</sub> | 综合分析网页 JS、WASM 和网络流量，支持 CDP 与 AST 变换 | <sub>2026-12-18</sub><br>[release-0.4.6](https://github.com/vmoranv/jshookmcp/releases/tag/release-0.4.6) | ![2,176 stars](https://img.shields.io/badge/%E2%98%85-2%2C176-f3c969?labelColor=30363d) |
-| **[JS Reverse MCP](https://github.com/zhizhuodemao/js-reverse-mcp)**<br><sub>MCP</sub> | 在真实浏览器里定位请求参数、Cookie 和调用链 | <sub>2026-12-16</sub><br>[v5.0.0](https://github.com/zhizhuodemao/js-reverse-mcp/releases/tag/v5.0.0) | ![3,155 stars](https://img.shields.io/badge/%E2%98%85-3%2C155-f3c969?labelColor=30363d) |
-| **[JSReverser-MCP](https://github.com/NoOne-hub/JSReverser-MCP)**<br><sub>MCP / 工作流</sub> | 采集网页运行时证据，并按固定流程在本地复现 | <sub>2026-05-31</sub><br>[v2.0.4](https://github.com/NoOne-hub/JSReverser-MCP/releases/tag/v2.0.4) | ![1,072 stars](https://img.shields.io/badge/%E2%98%85-1%2C072-f3c969?labelColor=30363d) |
+| **[jshookmcp](https://github.com/vmoranv/jshookmcp)**<br><sub>MCP</sub> | 综合分析网页 JS、WASM 和网络流量，支持 CDP 与 AST 变换 | <sub>2026-12-20</sub><br>[release-0.4.6](https://github.com/vmoranv/jshookmcp/releases/tag/release-0.4.6) | ![2,177 stars](https://img.shields.io/badge/%E2%98%85-2%2C177-f3c969?labelColor=30363d) |
+| **[JS Reverse MCP](https://github.com/zhizhuodemao/js-reverse-mcp)**<br><sub>MCP</sub> | 在真实浏览器里定位请求参数、Cookie 和调用链 | <sub>2026-12-16</sub><br>[v5.0.0](https://github.com/zhizhuodemao/js-reverse-mcp/releases/tag/v5.0.0) | ![3,157 stars](https://img.shields.io/badge/%E2%98%85-3%2C157-f3c969?labelColor=30363d) |
+| **[JSReverser-MCP](https://github.com/NoOne-hub/JSReverser-MCP)**<br><sub>MCP / 工作流</sub> | 采集网页运行时证据，并按固定流程在本地复现 | <sub>2026-05-31</sub><br>[v2.0.4](https://github.com/NoOne-hub/JSReverser-MCP/releases/tag/v2.0.4) | ![1,071 stars](https://img.shields.io/badge/%E2%98%85-1%2C071-f3c969?labelColor=30363d) |
 
 ### JS 逆向 Skill
 
 | 项目 | 用途 | 更新 | Stars |
 | :--- | :--- | :--- | :---: |
-| **[hello_js_reverse_skill](https://github.com/WhiteNightShadow/hello_js_reverse_skill)**<br><sub>Skill</sub> | 串联网络捕获、源码定位和 JS 算法还原 | <sub>2026-12-18</sub><br>[v3.20.0](https://github.com/WhiteNightShadow/hello_js_reverse_skill/releases/tag/v3.20.0) | ![1,474 stars](https://img.shields.io/badge/%E2%98%85-1%2C474-f3c969?labelColor=30363d) |
+| **[hello_js_reverse_skill](https://github.com/WhiteNightShadow/hello_js_reverse_skill)**<br><sub>Skill</sub> | 串联网络捕获、源码定位和 JS 算法还原 | <sub>2026-12-18</sub><br>[v3.20.0](https://github.com/WhiteNightShadow/hello_js_reverse_skill/releases/tag/v3.20.0) | ![1,477 stars](https://img.shields.io/badge/%E2%98%85-1%2C477-f3c969?labelColor=30363d) |
 | **[js-reverse-automation--skill](https://github.com/Fausto-404/js-reverse-automation--skill)**<br><sub>Skill</sub> | 把浏览器里的加解密函数封装成可调用接口 | <sub>2026-10-10</sub><br>[v2.2](https://github.com/Fausto-404/js-reverse-automation--skill/releases/tag/v2.2) | ![623 stars](https://img.shields.io/badge/%E2%98%85-623-f3c969?labelColor=30363d) |
-| **[xbsReverseSkill](https://github.com/lwjjike/xbsReverseSkill)**<br><sub>Skill 套件</sub> | 按任务组合 AST 分析、协议分析和浏览器环境模拟 | <sub>2026-07-21</sub><br>[v1.0.0](https://github.com/lwjjike/xbsReverseSkill/releases/tag/v1.0.0) | ![397 stars](https://img.shields.io/badge/%E2%98%85-397-f3c969?labelColor=30363d) |
+| **[xbsReverseSkill](https://github.com/lwjjike/xbsReverseSkill)**<br><sub>Skill 套件</sub> | 按任务组合 AST 分析、协议分析和浏览器环境模拟 | <sub>2026-07-21</sub><br>[v1.0.0](https://github.com/lwjjike/xbsReverseSkill/releases/tag/v1.0.0) | ![398 stars](https://img.shields.io/badge/%E2%98%85-398-f3c969?labelColor=30363d) |
 
 ### 定制浏览器与引擎级分析
 
@@ -154,13 +154,13 @@ Awesome AI Reverse Engineering 收集 AI 辅助逆向工具，覆盖 JavaScript 
 
 | 项目 | 用途 | 更新 | Stars |
 | :--- | :--- | :--- | :---: |
-| **[Hex-Rays IDA MCP](https://github.com/HexRaysSA/ida-mcp)**<br><sub>IDA 插件 / MCP</sub> | 用 Hex-Rays 官方 MCP 协调 GUI 与无头 IDA，共享分析数据库 | <sub>2026-12-07</sub><br>[v20261207.0.1](https://github.com/HexRaysSA/ida-mcp/releases/tag/v20261207.0.1) | ![1,829 stars](https://img.shields.io/badge/%E2%98%85-1%2C829-f3c969?labelColor=30363d) |
-| **[IDA Pro MCP](https://github.com/mrexodia/ida-pro-mcp)**<br><sub>MCP / idalib</sub> | 用 `idalib-mcp` 做反编译、交叉引用查询和符号整理 | <sub>2026-12-02</sub><br>[1.4.0](https://github.com/mrexodia/ida-pro-mcp/releases/tag/1.4.0) | ![13,803 stars](https://img.shields.io/badge/%E2%98%85-13%2C803-f3c969?labelColor=30363d) |
+| **[Hex-Rays IDA MCP](https://github.com/HexRaysSA/ida-mcp)**<br><sub>IDA 插件 / MCP</sub> | 用 Hex-Rays 官方 MCP 协调 GUI 与无头 IDA，共享分析数据库 | <sub>2026-12-07</sub><br>[v20261207.0.1](https://github.com/HexRaysSA/ida-mcp/releases/tag/v20261207.0.1) | ![1,839 stars](https://img.shields.io/badge/%E2%98%85-1%2C839-f3c969?labelColor=30363d) |
+| **[IDA Pro MCP](https://github.com/mrexodia/ida-pro-mcp)**<br><sub>MCP / idalib</sub> | 用 `idalib-mcp` 做反编译、交叉引用查询和符号整理 | <sub>2026-12-02</sub><br>[1.4.0](https://github.com/mrexodia/ida-pro-mcp/releases/tag/1.4.0) | ![13,816 stars](https://img.shields.io/badge/%E2%98%85-13%2C816-f3c969?labelColor=30363d) |
 | **[IDASQL](https://github.com/allthingsida/idasql)**<br><sub>IDA 插件 / CLI / HTTP / MCP</sub> | 通过 SQL 查询函数、类型和交叉引用，并修改当前 IDA 数据库 | <sub>2026-12-14</sub><br>[v0.0.21](https://github.com/allthingsida/idasql/releases/tag/v0.0.21) | ![487 stars](https://img.shields.io/badge/%E2%98%85-487-f3c969?labelColor=30363d) |
-| **[IDA-NO-MCP](https://github.com/P4nda0s/IDA-NO-MCP)**<br><sub>IDA 插件 / 导出工具</sub> | 批量导出 IDA 分析结果，交给 AI 编码工具建立索引 | <sub>2026-07-26</sub> | ![2,095 stars](https://img.shields.io/badge/%E2%98%85-2%2C095-f3c969?labelColor=30363d) |
+| **[IDA-NO-MCP](https://github.com/P4nda0s/IDA-NO-MCP)**<br><sub>IDA 插件 / 导出工具</sub> | 批量导出 IDA 分析结果，交给 AI 编码工具建立索引 | <sub>2026-07-26</sub> | ![2,096 stars](https://img.shields.io/badge/%E2%98%85-2%2C096-f3c969?labelColor=30363d) |
 | **[Gepetto](https://github.com/JusticeRage/Gepetto)**<br><sub>IDA AI 插件</sub> | 在 IDA 中调用本地或云端模型解释函数、建议命名 | <sub>2026-08-15</sub><br>[v1.5.1](https://github.com/JusticeRage/Gepetto/releases/tag/v1.5.1) | ![3,500 stars](https://img.shields.io/badge/%E2%98%85-3%2C500-f3c969?labelColor=30363d) |
-| **[ida-mcp-rs](https://github.com/blacktop/ida-mcp-rs)**<br><sub>MCP</sub> | 在服务器或流水线中运行无头 IDA 分析 | <sub>2026-12-14</sub><br>[v9.5.4](https://github.com/blacktop/ida-mcp-rs/releases/tag/v9.5.4) | ![925 stars](https://img.shields.io/badge/%E2%98%85-925-f3c969?labelColor=30363d) |
-| **[ida-multi-mcp](https://github.com/MeroZemory/ida-multi-mcp)**<br><sub>IDA 插件 / MCP</sub> | 通过一个端点并行分析多份二进制，比较跨样本函数 | <sub>2026-12-12</sub> | ![483 stars](https://img.shields.io/badge/%E2%98%85-483-f3c969?labelColor=30363d) |
+| **[ida-mcp-rs](https://github.com/blacktop/ida-mcp-rs)**<br><sub>MCP</sub> | 在服务器或流水线中运行无头 IDA 分析 | <sub>2026-12-14</sub><br>[v9.5.4](https://github.com/blacktop/ida-mcp-rs/releases/tag/v9.5.4) | ![927 stars](https://img.shields.io/badge/%E2%98%85-927-f3c969?labelColor=30363d) |
+| **[ida-multi-mcp](https://github.com/MeroZemory/ida-multi-mcp)**<br><sub>IDA 插件 / MCP</sub> | 通过一个端点并行分析多份二进制，比较跨样本函数 | <sub>2026-12-12</sub> | ![482 stars](https://img.shields.io/badge/%E2%98%85-482-f3c969?labelColor=30363d) |
 
 > IDASQL 需 IDA Pro 9.2–9.5 及对应版本的构建；无头模式使用 idalib，伪代码功能需 Hex-Rays 反编译器。SQL 虚拟表直接操作当前 IDA 数据库，修改会立即反映在 IDA 中。
 
@@ -170,12 +170,12 @@ Awesome AI Reverse Engineering 收集 AI 辅助逆向工具，覆盖 JavaScript 
 
 | 项目 | 用途 | 更新 | Stars |
 | :--- | :--- | :--- | :---: |
-| **[Ghidra MCP Server](https://github.com/bethington/ghidra-mcp)**<br><sub>Ghidra 插件 / MCP</sub> | 在 Ghidra GUI 或无头模式中批量分析，查看 P-code 和调试数据 | <sub>2026-12-15</sub><br>[v7.2.0](https://github.com/bethington/ghidra-mcp/releases/tag/v7.2.0) | ![6,525 stars](https://img.shields.io/badge/%E2%98%85-6%2C525-f3c969?labelColor=30363d) |
+| **[Ghidra MCP Server](https://github.com/bethington/ghidra-mcp)**<br><sub>Ghidra 插件 / MCP</sub> | 在 Ghidra GUI 或无头模式中批量分析，查看 P-code 和调试数据 | <sub>2026-12-15</sub><br>[v7.2.0](https://github.com/bethington/ghidra-mcp/releases/tag/v7.2.0) | ![6,534 stars](https://img.shields.io/badge/%E2%98%85-6%2C534-f3c969?labelColor=30363d) |
 | **[auto-re-agent](https://github.com/Dryxio/reagent)**<br><sub>Agent / Ghidra 后端</sub> | 从反编译结果重建 C/C++ 函数，并用构建测试核对行为 | <sub>2026-09-09</sub><br>[v0.4.0](https://github.com/Dryxio/reagent/releases/tag/v0.4.0) | ![2,497 stars](https://img.shields.io/badge/%E2%98%85-2%2C497-f3c969?labelColor=30363d) |
-| **[reverse-engineering-assistant](https://github.com/cyberkaida/reverse-engineering-assistant)**<br><sub>Ghidra 插件 / MCP</sub> | 通过 MCP 查看 Ghidra 反编译结果、整理类型和注释 | <sub>2026-12-11</sub><br>[v7.3.2](https://github.com/cyberkaida/reverse-engineering-assistant/releases/tag/v7.3.2) | ![1,015 stars](https://img.shields.io/badge/%E2%98%85-1%2C015-f3c969?labelColor=30363d) |
+| **[reverse-engineering-assistant](https://github.com/cyberkaida/reverse-engineering-assistant)**<br><sub>Ghidra 插件 / MCP</sub> | 通过 MCP 查看 Ghidra 反编译结果、整理类型和注释 | <sub>2026-12-11</sub><br>[v7.3.2](https://github.com/cyberkaida/reverse-engineering-assistant/releases/tag/v7.3.2) | ![1,016 stars](https://img.shields.io/badge/%E2%98%85-1%2C016-f3c969?labelColor=30363d) |
 | **[GhidrAssistMCP](https://github.com/symgraph/GhidrAssistMCP)**<br><sub>Ghidra 原生扩展 / MCP</sub> | 在 Ghidra 进程内提供实时分析和 Agent 工具调用 | <sub>2026-11-23</sub><br>[3.1.0](https://github.com/symgraph/GhidrAssistMCP/releases/tag/3.1.0) | ![829 stars](https://img.shields.io/badge/%E2%98%85-829-f3c969?labelColor=30363d) |
 | **[GhidraGPT](https://github.com/weirdmachine64/GhidraGPT)**<br><sub>Ghidra AI 插件</sub> | 在 Ghidra 中与多种模型对话，解释函数和建议符号名 | <sub>2026-07-22</sub><br>[v1.4.0](https://github.com/weirdmachine64/GhidraGPT/releases/tag/v1.4.0) | ![859 stars](https://img.shields.io/badge/%E2%98%85-859-f3c969?labelColor=30363d) |
-| **[PyGhidra-MCP](https://github.com/clearbluejar/pyghidra-mcp)**<br><sub>CLI / MCP</sub> | 用 PyGhidra 编写无头分析脚本，也可共享 GUI 分析状态 | <sub>2026-12-18</sub><br>[v0.3.0](https://github.com/clearbluejar/pyghidra-mcp/releases/tag/v0.3.0) | ![476 stars](https://img.shields.io/badge/%E2%98%85-476-f3c969?labelColor=30363d) |
+| **[PyGhidra-MCP](https://github.com/clearbluejar/pyghidra-mcp)**<br><sub>CLI / MCP</sub> | 用 PyGhidra 编写无头分析脚本，也可共享 GUI 分析状态 | <sub>2026-12-18</sub><br>[v0.3.0](https://github.com/clearbluejar/pyghidra-mcp/releases/tag/v0.3.0) | ![477 stars](https://img.shields.io/badge/%E2%98%85-477-f3c969?labelColor=30363d) |
 | **[OGhidra](https://github.com/llnl/OGhidra)**<br><sub>Ghidra 插件 / Agent</sub> | 在 Ghidra 内用自然语言查询分析结果并构建知识图谱 | <sub>2026-12-08</sub> | ![475 stars](https://img.shields.io/badge/%E2%98%85-475-f3c969?labelColor=30363d) |
 
 ## 二进制与原生程序逆向
@@ -187,7 +187,7 @@ Awesome AI Reverse Engineering 收集 AI 辅助逆向工具，覆盖 JavaScript 
 | 项目 | 用途 | 更新 | Stars |
 | :--- | :--- | :--- | :---: |
 | **[Radare2 MCP Server](https://github.com/radareorg/radare2-mcp)**<br><sub>radare2 插件 / MCP</sub> | 把本地或远程 radare2 会话接入 Agent，支持无头和只读分析 | <sub>2026-12-09</sub><br>[1.9.0](https://github.com/radareorg/radare2-mcp/releases/tag/1.9.0) | ![402 stars](https://img.shields.io/badge/%E2%98%85-402-f3c969?labelColor=30363d) |
-| **[r2ai](https://github.com/radareorg/r2ai)**<br><sub>radare2 AI 插件</sub> | 在 radare2 中用本地或云端模型解释、命名和辅助反编译 | <sub>2026-12-18</sub><br>[1.5.4](https://github.com/radareorg/r2ai/releases/tag/1.5.4) | ![555 stars](https://img.shields.io/badge/%E2%98%85-555-f3c969?labelColor=30363d) |
+| **[r2ai](https://github.com/radareorg/r2ai)**<br><sub>radare2 AI 插件</sub> | 在 radare2 中用本地或云端模型解释、命名和辅助反编译 | <sub>2026-12-18</sub><br>[1.5.4](https://github.com/radareorg/r2ai/releases/tag/1.5.4) | ![556 stars](https://img.shields.io/badge/%E2%98%85-556-f3c969?labelColor=30363d) |
 
 ### Python 逆向与反混淆
 
@@ -199,14 +199,14 @@ Awesome AI Reverse Engineering 收集 AI 辅助逆向工具，覆盖 JavaScript 
 
 | 项目 | 用途 | 更新 | Stars |
 | :--- | :--- | :--- | :---: |
-| **[DecompilerServer](https://github.com/pardeike/DecompilerServer)**<br><sub>MCP / Skill</sub> | 比较多个 .NET 程序集的结构与方法，覆盖 Unity 托管代码（需 .NET 10） | <sub>2026-11-22</sub><br>[v1.5.0](https://github.com/pardeike/DecompilerServer/releases/tag/v1.5.0) | ![135 stars](https://img.shields.io/badge/%E2%98%85-135-f3c969?labelColor=30363d) |
+| **[DecompilerServer](https://github.com/pardeike/DecompilerServer)**<br><sub>MCP / Skill</sub> | 比较多个 .NET 程序集的结构与方法，覆盖 Unity 托管代码（需 .NET 10） | <sub>2026-11-22</sub><br>[v1.5.0](https://github.com/pardeike/DecompilerServer/releases/tag/v1.5.0) | ![137 stars](https://img.shields.io/badge/%E2%98%85-137-f3c969?labelColor=30363d) |
 | **[ILSpy-Mcp](https://github.com/bivex/ILSpy-Mcp)**<br><sub>.NET 反编译器 / MCP</sub> | 用 ILSpy 检索托管 `.dll` 和 `.exe` 的类型并反编译方法 | <sub>2026-08-10</sub><br>[v1.0.3](https://github.com/bivex/ILSpy-Mcp/releases/tag/v1.0.3) | ![81 stars](https://img.shields.io/badge/%E2%98%85-81-f3c969?labelColor=30363d) |
 
 ### 动态调试与内存分析
 
 | 项目 | 用途 | 更新 | Stars |
 | :--- | :--- | :--- | :---: |
-| **[Cheat Engine MCP Bridge](https://github.com/miscusi-peek/cheatengine-mcp-bridge)**<br><sub>Cheat Engine 桥接 / MCP</sub> | 通过 Cheat Engine 扫描进程内存、跟踪指针链并恢复结构 | <sub>2026-08-14</sub> | ![1,927 stars](https://img.shields.io/badge/%E2%98%85-1%2C927-f3c969?labelColor=30363d) |
+| **[Cheat Engine MCP Bridge](https://github.com/miscusi-peek/cheatengine-mcp-bridge)**<br><sub>Cheat Engine 桥接 / MCP</sub> | 通过 Cheat Engine 扫描进程内存、跟踪指针链并恢复结构 | <sub>2026-08-14</sub> | ![1,930 stars](https://img.shields.io/badge/%E2%98%85-1%2C930-f3c969?labelColor=30363d) |
 | **[x64dbg-mcp](https://github.com/SetsunaYukiOvO/x64dbg-mcp)**<br><sub>x64dbg 插件 / MCP</sub> | 在 x64dbg 或 x32dbg 中设置断点、查看寄存器和内存 | <sub>2026-10-28</sub><br>[v1.0.12](https://github.com/SetsunaYukiOvO/x64dbg-mcp/releases/tag/v1.0.12) | ![564 stars](https://img.shields.io/badge/%E2%98%85-564-f3c969?labelColor=30363d) |
 
 ### 其他逆向软件集成
@@ -219,10 +219,10 @@ Awesome AI Reverse Engineering 收集 AI 辅助逆向工具，覆盖 JavaScript 
 
 | 项目 | 用途 | 更新 | Stars |
 | :--- | :--- | :--- | :---: |
-| **[reverse-skill](https://github.com/zhaoxuya520/reverse-skill)**<br><sub>Skill / Router</sub> | 为授权安全研究挑选工具、串联分析步骤并生成报告 | <sub>2026-11-14</sub><br>[v1.0.1](https://github.com/zhaoxuya520/reverse-skill/releases/tag/v1.0.1) | ![46,584 stars](https://img.shields.io/badge/%E2%98%85-46%2C584-f3c969?labelColor=30363d) |
+| **[reverse-skill](https://github.com/zhaoxuya520/reverse-skill)**<br><sub>Skill / Router</sub> | 为授权安全研究挑选工具、串联分析步骤并生成报告 | <sub>2026-11-14</sub><br>[v1.0.1](https://github.com/zhaoxuya520/reverse-skill/releases/tag/v1.0.1) | ![46,609 stars](https://img.shields.io/badge/%E2%98%85-46%2C609-f3c969?labelColor=30363d) |
 | **[HexGraph](https://github.com/branover/hexgraph)**<br><sub>本地工作站 / Agent / MCP</sub> | 集中管理二进制和固件研究的反编译结果、验证证据和笔记 | <sub>2026-08-15</sub><br>[hexgraph-v0.9.0](https://github.com/branover/hexgraph/releases/tag/hexgraph-v0.9.0) | ![22 stars](https://img.shields.io/badge/%E2%98%85-22-f3c969?labelColor=30363d) |
 | **[revula](https://github.com/president-xd/revula)**<br><sub>MCP 平台</sub> | 在一个 MCP 后端编排静态分析、动态调试和批处理 | <sub>2026-08-16</sub> | ![93 stars](https://img.shields.io/badge/%E2%98%85-93-f3c969?labelColor=30363d) |
-| **[REA](https://github.com/morluto/rea)**<br><sub>Agent / CLI / MCP / Skill</sub> | 在本地调查原生、Electron 或 .NET 应用，保存证据并比较版本 | <sub>2026-12-19</sub><br>[rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) | ![504,216 stars](https://img.shields.io/badge/%E2%98%85-504%2C216-f3c969?labelColor=30363d) |
+| **[REA](https://github.com/morluto/rea)**<br><sub>Agent / CLI / MCP / Skill</sub> | 在本地调查原生、Electron 或 .NET 应用，保存证据并比较版本 | <sub>2026-12-20</sub><br>[rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) | ![505,056 stars](https://img.shields.io/badge/%E2%98%85-505%2C056-f3c969?labelColor=30363d) |
 | **[Reversecore MCP](https://github.com/sjkim1127/Reversecore_MCP)**<br><sub>MCP 平台</sub> | 串联 radare2、YARA、Volatility 等工具，汇总分析和取证结果 | <sub>2026-12-15</sub><br>[v3.2.1](https://github.com/sjkim1127/Reversecore_MCP/releases/tag/v3.2.1) | ![230 stars](https://img.shields.io/badge/%E2%98%85-230-f3c969?labelColor=30363d) |
 
 ## Android 与 iOS 安全分析
@@ -233,9 +233,9 @@ Awesome AI Reverse Engineering 收集 AI 辅助逆向工具，覆盖 JavaScript 
 
 | 项目 | 用途 | 更新 | Stars |
 | :--- | :--- | :--- | :---: |
-| **[Android Reverse Engineering Skill](https://github.com/SimoneAvogadro/android-reverse-engineering-skill)**<br><sub>Skill</sub> | 从 Android 应用定位 Retrofit、OkHttp 接口和调用链 | <sub>2026-12-15</sub><br>[v1.9.1](https://github.com/SimoneAvogadro/android-reverse-engineering-skill/releases/tag/v1.9.1) | ![8,942 stars](https://img.shields.io/badge/%E2%98%85-8%2C942-f3c969?labelColor=30363d) |
-| **[jadx-headless-mcp](https://github.com/1013503897/jadx-headless-mcp)**<br><sub>JVM / MCP</sub> | 无 GUI 地读取 APK/DEX 源码、资源和交叉引用 | <sub>2026-12-17</sub><br>[v0.9.0](https://github.com/1013503897/jadx-headless-mcp/releases/tag/v0.9.0) | ![203 stars](https://img.shields.io/badge/%E2%98%85-203-f3c969?labelColor=30363d) |
-| **[JADX-AI-MCP](https://github.com/zinja-coder/jadx-ai-mcp)**<br><sub>JADX 插件 / MCP</sub> | 在 JADX 界面中结合上下文阅读和审查 APK 代码 | <sub>2026-12-01</sub><br>[v6.5.0](https://github.com/zinja-coder/jadx-ai-mcp/releases/tag/v6.5.0) | ![3,111 stars](https://img.shields.io/badge/%E2%98%85-3%2C111-f3c969?labelColor=30363d) |
+| **[Android Reverse Engineering Skill](https://github.com/SimoneAvogadro/android-reverse-engineering-skill)**<br><sub>Skill</sub> | 从 Android 应用定位 Retrofit、OkHttp 接口和调用链 | <sub>2026-12-15</sub><br>[v1.9.1](https://github.com/SimoneAvogadro/android-reverse-engineering-skill/releases/tag/v1.9.1) | ![8,946 stars](https://img.shields.io/badge/%E2%98%85-8%2C946-f3c969?labelColor=30363d) |
+| **[jadx-headless-mcp](https://github.com/1013503897/jadx-headless-mcp)**<br><sub>JVM / MCP</sub> | 无 GUI 地读取 APK/DEX 源码、资源和交叉引用 | <sub>2026-12-17</sub><br>[v0.9.0](https://github.com/1013503897/jadx-headless-mcp/releases/tag/v0.9.0) | ![204 stars](https://img.shields.io/badge/%E2%98%85-204-f3c969?labelColor=30363d) |
+| **[JADX-AI-MCP](https://github.com/zinja-coder/jadx-ai-mcp)**<br><sub>JADX 插件 / MCP</sub> | 在 JADX 界面中结合上下文阅读和审查 APK 代码 | <sub>2026-12-01</sub><br>[v6.5.0](https://github.com/zinja-coder/jadx-ai-mcp/releases/tag/v6.5.0) | ![3,113 stars](https://img.shields.io/badge/%E2%98%85-3%2C113-f3c969?labelColor=30363d) |
 | **[apktool-mcp-server](https://github.com/zinja-coder/apktool-mcp-server)**<br><sub>Apktool / MCP</sub> | 通过 MCP 解包和重建 APK，检查清单、资源和 Smali | <sub>2026-07-02</sub><br>[V3.0.2](https://github.com/zinja-coder/apktool-mcp-server/releases/tag/V3.0.2) | ![725 stars](https://img.shields.io/badge/%E2%98%85-725-f3c969?labelColor=30363d) |
 | **[SOMCP](https://github.com/bilieebiliee1-design/SOMCP)**<br><sub>原生 SO / MCP</sub> | 在 Android 设备上分析原生 SO，查看 ELF 结构和反汇编 | <sub>2026-12-09</sub><br>[v1.0.23](https://github.com/bilieebiliee1-design/SOMCP/releases/tag/v1.0.23) | ![231 stars](https://img.shields.io/badge/%E2%98%85-231-f3c969?labelColor=30363d) |
 
@@ -243,9 +243,9 @@ Awesome AI Reverse Engineering 收集 AI 辅助逆向工具，覆盖 JavaScript 
 
 | 项目 | 用途 | 更新 | Stars |
 | :--- | :--- | :--- | :---: |
-| **[FIRERPA](https://github.com/firerpa/lamda)**<br><sub>Android 平台 / MCP / Agent</sub> | 远程管理多台 Android 设备，结合 UI 自动化、流量观测和 Frida | <sub>2026-12-06</sub><br>[v10.15](https://github.com/firerpa/lamda/releases/tag/v10.15) | ![8,835 stars](https://img.shields.io/badge/%E2%98%85-8%2C835-f3c969?labelColor=30363d) |
+| **[FIRERPA](https://github.com/firerpa/lamda)**<br><sub>Android 平台 / MCP / Agent</sub> | 远程管理多台 Android 设备，结合 UI 自动化、流量观测和 Frida | <sub>2026-12-06</sub><br>[v10.15](https://github.com/firerpa/lamda/releases/tag/v10.15) | ![8,837 stars](https://img.shields.io/badge/%E2%98%85-8%2C837-f3c969?labelColor=30363d) |
 | **[frida-analykit](https://github.com/ZSA233/frida-analykit)**<br><sub>Frida 工具包 / MCP</sub> | 在 Android 上用 Frida 做运行时分析和 Hook，集中管理 Frida 版本 | <sub>2026-05-16</sub><br>[v2.1.4](https://github.com/ZSA233/frida-analykit/releases/tag/v2.1.4) | ![158 stars](https://img.shields.io/badge/%E2%98%85-158-f3c969?labelColor=30363d) |
-| **[iOS MCP](https://github.com/witchan/ios-mcp)**<br><sub>MCP</sub> | 管理越狱 iOS 设备上的应用、文件、日志和输入 | <sub>2026-09-27</sub><br>[v1.2.8](https://github.com/witchan/ios-mcp/releases/tag/v1.2.8) | ![724 stars](https://img.shields.io/badge/%E2%98%85-724-f3c969?labelColor=30363d) |
+| **[iOS MCP](https://github.com/witchan/ios-mcp)**<br><sub>MCP</sub> | 管理越狱 iOS 设备上的应用、文件、日志和输入 | <sub>2026-09-27</sub><br>[v1.2.8](https://github.com/witchan/ios-mcp/releases/tag/v1.2.8) | ![726 stars](https://img.shields.io/badge/%E2%98%85-726-f3c969?labelColor=30363d) |
 
 ## 浏览器自动化与流量分析
 
@@ -253,8 +253,8 @@ Awesome AI Reverse Engineering 收集 AI 辅助逆向工具，覆盖 JavaScript 
 
 | 项目 | 用途 | 更新 | Stars |
 | :--- | :--- | :--- | :---: |
-| **[reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)**<br><sub>Agent / CLI</sub> | 从浏览器流量或 HAR 生成 Python、JS 或 TS API 客户端 | <sub>2026-12-14</sub><br>[v0.17.0](https://github.com/kalil0321/reverse-api-engineer/releases/tag/v0.17.0) | ![5,946 stars](https://img.shields.io/badge/%E2%98%85-5%2C946-f3c969?labelColor=30363d) |
-| **[Camoufox MCP Server](https://github.com/whit3rabbit/camoufox-mcp)**<br><sub>MCP</sub> | 自动化浏览器操作，按会话隔离环境并配置指纹与代理 | <sub>2026-12-14</sub><br>[v2.8.0](https://github.com/whit3rabbit/camoufox-mcp/releases/tag/v2.8.0) | ![61 stars](https://img.shields.io/badge/%E2%98%85-61-f3c969?labelColor=30363d) |
+| **[reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)**<br><sub>Agent / CLI</sub> | 从浏览器流量或 HAR 生成 Python、JS 或 TS API 客户端 | <sub>2026-12-19</sub><br>[v0.17.0](https://github.com/kalil0321/reverse-api-engineer/releases/tag/v0.17.0) | ![6,203 stars](https://img.shields.io/badge/%E2%98%85-6%2C203-f3c969?labelColor=30363d) |
+| **[Camoufox MCP Server](https://github.com/whit3rabbit/camoufox-mcp)**<br><sub>MCP</sub> | 自动化浏览器操作，按会话隔离环境并配置指纹与代理 | <sub>2026-12-19</sub><br>[v2.8.1](https://github.com/whit3rabbit/camoufox-mcp/releases/tag/v2.8.1) | ![61 stars](https://img.shields.io/badge/%E2%98%85-61-f3c969?labelColor=30363d) |
 | **[mitmproxy-mcp](https://github.com/snapspecter/mitmproxy-mcp)**<br><sub>mitmproxy / MCP</sub> | 通过 MCP 搜索、检查和重放 mitmproxy 中的 HTTP(S) 流量 | <sub>2026-11-06</sub><br>[v0.8.0](https://github.com/snapspecter/mitmproxy-mcp/releases/tag/v0.8.0) | ![149 stars](https://img.shields.io/badge/%E2%98%85-149-f3c969?labelColor=30363d) |
 | **[CipherBridge](https://github.com/CuriousLearnerDev/CipherBridge)**<br><sub>桌面工作站 / AI Agent</sub> | 把 App 或网页加密流量与 Burp 串联起来分析 | <sub>2026-11-15</sub><br>[5.0](https://github.com/CuriousLearnerDev/CipherBridge/releases/tag/5.0) | ![481 stars](https://img.shields.io/badge/%E2%98%85-481-f3c969?labelColor=30363d) |
 | **[Anything Analyzer](https://github.com/Mouseww/anything-analyzer)**<br><sub>桌面工作站</sub> | 在同一个桌面工作站使用浏览器、代理和 Hook 分析协议 | <sub>2026-12-11</sub><br>[v3.7.2](https://github.com/Mouseww/anything-analyzer/releases/tag/v3.7.2) | ![3,994 stars](https://img.shields.io/badge/%E2%98%85-3%2C994-f3c969?labelColor=30363d) |
@@ -265,17 +265,17 @@ Awesome AI Reverse Engineering 收集 AI 辅助逆向工具，覆盖 JavaScript 
 
 | 项目 | 用途 | 更新 | Stars |
 | :--- | :--- | :--- | :---: |
-| **[Ghidra](https://github.com/NationalSecurityAgency/ghidra)**<br><sub>反编译器 / 分析框架</sub> | 跨平台反编译原生二进制、恢复类型并运行无头脚本 | <sub>2026-12-17</sub><br>[Ghidra_12.2_build](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build) | ![103,418 stars](https://img.shields.io/badge/%E2%98%85-103%2C418-f3c969?labelColor=30363d) |
-| **[jadx](https://github.com/skylot/jadx)**<br><sub>Android 反编译器</sub> | 把 APK/DEX 转成 Java 代码，查看交叉引用和资源 | <sub>2026-12-14</sub><br>[v1.5.7](https://github.com/skylot/jadx/releases/tag/v1.5.7) | ![52,389 stars](https://img.shields.io/badge/%E2%98%85-52%2C389-f3c969?labelColor=30363d) |
-| **[Apktool](https://github.com/iBotPeaches/Apktool)**<br><sub>APK 解包 / 重建工具</sub> | 解包 APK 的资源与 Smali，检查或修改后重建 | <sub>2026-12-14</sub><br>[v3.0.3](https://github.com/iBotPeaches/Apktool/releases/tag/v3.0.3) | ![27,651 stars](https://img.shields.io/badge/%E2%98%85-27%2C651-f3c969?labelColor=30363d) |
-| **[Frida](https://github.com/frida/frida)**<br><sub>动态插桩工具包</sub> | 在运行时观测应用行为、追踪函数并执行自定义插桩脚本 | <sub>2026-12-16</sub><br>[17.32.1](https://github.com/frida/frida/releases/tag/17.32.1) | ![23,277 stars](https://img.shields.io/badge/%E2%98%85-23%2C277-f3c969?labelColor=30363d) |
-| **[ILSpy](https://github.com/icsharpcode/ILSpy)**<br><sub>.NET 反编译器</sub> | 浏览 .NET 程序集的类型与元数据，将方法反编译为 C# | <sub>2026-12-19</sub><br>[v11.3](https://github.com/icsharpcode/ILSpy/releases/tag/v11.3) | ![27,361 stars](https://img.shields.io/badge/%E2%98%85-27%2C361-f3c969?labelColor=30363d) |
-| **[radare2](https://github.com/radareorg/radare2)**<br><sub>CLI / 分析框架</sub> | 在终端里反汇编、调试和脚本化分析二进制 | <sub>2026-12-19</sub><br>[6.2.6](https://github.com/radareorg/radare2/releases/tag/6.2.6) | ![25,680 stars](https://img.shields.io/badge/%E2%98%85-25%2C680-f3c969?labelColor=30363d) |
-| **[x64dbg](https://github.com/x64dbg/x64dbg)**<br><sub>Windows 调试器</sub> | 调试 Windows x64/x86 用户态程序，查看断点、寄存器和内存 | <sub>2026-12-05</sub><br>[2026.05.27](https://github.com/x64dbg/x64dbg/releases/tag/2026.05.27) | ![50,636 stars](https://img.shields.io/badge/%E2%98%85-50%2C636-f3c969?labelColor=30363d) |
-| **[angr](https://github.com/angr/angr)**<br><sub>二进制分析 / 符号执行框架</sub> | 恢复二进制控制流，用符号执行探索路径和求解约束 | <sub>2026-12-19</sub> | ![9,539 stars](https://img.shields.io/badge/%E2%98%85-9%2C539-f3c969?labelColor=30363d) |
-| **[mitmproxy](https://github.com/mitmproxy/mitmproxy)**<br><sub>HTTP/HTTPS 代理</sub> | 交互式检查或重放 HTTP(S) 请求，用 Python 脚本扩展 | <sub>2026-12-18</sub><br>[v12.3.2](https://github.com/mitmproxy/mitmproxy/releases/tag/v12.3.2) | ![47,759 stars](https://img.shields.io/badge/%E2%98%85-47%2C759-f3c969?labelColor=30363d) |
-| **[Rizin](https://github.com/rizinorg/rizin)**<br><sub>CLI / 分析框架</sub> | 用源于 radare2 的命令行框架反汇编、调试和集成分析脚本 | <sub>2026-12-18</sub><br>[v0.9.1](https://github.com/rizinorg/rizin/releases/tag/v0.9.1) | ![4,330 stars](https://img.shields.io/badge/%E2%98%85-4%2C330-f3c969?labelColor=30363d) |
-| **[wxapkg](https://github.com/wux1an/wxapkg)**<br><sub>桌面工具</sub> | 扫描、解密和解包微信小程序的 `.wxapkg` 文件 | <sub>2026-04-28</sub><br>[v2.0.0](https://github.com/wux1an/wxapkg/releases/tag/v2.0.0) | ![4,488 stars](https://img.shields.io/badge/%E2%98%85-4%2C488-f3c969?labelColor=30363d) |
+| **[Ghidra](https://github.com/NationalSecurityAgency/ghidra)**<br><sub>反编译器 / 分析框架</sub> | 跨平台反编译原生二进制、恢复类型并运行无头脚本 | <sub>2026-12-17</sub><br>[Ghidra_12.2_build](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build) | ![103,515 stars](https://img.shields.io/badge/%E2%98%85-103%2C515-f3c969?labelColor=30363d) |
+| **[jadx](https://github.com/skylot/jadx)**<br><sub>Android 反编译器</sub> | 把 APK/DEX 转成 Java 代码，查看交叉引用和资源 | <sub>2026-12-14</sub><br>[v1.5.7](https://github.com/skylot/jadx/releases/tag/v1.5.7) | ![52,400 stars](https://img.shields.io/badge/%E2%98%85-52%2C400-f3c969?labelColor=30363d) |
+| **[Apktool](https://github.com/iBotPeaches/Apktool)**<br><sub>APK 解包 / 重建工具</sub> | 解包 APK 的资源与 Smali，检查或修改后重建 | <sub>2026-12-14</sub><br>[v3.0.3](https://github.com/iBotPeaches/Apktool/releases/tag/v3.0.3) | ![27,659 stars](https://img.shields.io/badge/%E2%98%85-27%2C659-f3c969?labelColor=30363d) |
+| **[Frida](https://github.com/frida/frida)**<br><sub>动态插桩工具包</sub> | 在运行时观测应用行为、追踪函数并执行自定义插桩脚本 | <sub>2026-12-16</sub><br>[17.32.1](https://github.com/frida/frida/releases/tag/17.32.1) | ![23,288 stars](https://img.shields.io/badge/%E2%98%85-23%2C288-f3c969?labelColor=30363d) |
+| **[ILSpy](https://github.com/icsharpcode/ILSpy)**<br><sub>.NET 反编译器</sub> | 浏览 .NET 程序集的类型与元数据，将方法反编译为 C# | <sub>2026-12-19</sub><br>[v11.3](https://github.com/icsharpcode/ILSpy/releases/tag/v11.3) | ![27,364 stars](https://img.shields.io/badge/%E2%98%85-27%2C364-f3c969?labelColor=30363d) |
+| **[radare2](https://github.com/radareorg/radare2)**<br><sub>CLI / 分析框架</sub> | 在终端里反汇编、调试和脚本化分析二进制 | <sub>2026-12-20</sub><br>[6.2.6](https://github.com/radareorg/radare2/releases/tag/6.2.6) | ![25,688 stars](https://img.shields.io/badge/%E2%98%85-25%2C688-f3c969?labelColor=30363d) |
+| **[x64dbg](https://github.com/x64dbg/x64dbg)**<br><sub>Windows 调试器</sub> | 调试 Windows x64/x86 用户态程序，查看断点、寄存器和内存 | <sub>2026-12-05</sub><br>[2026.05.27](https://github.com/x64dbg/x64dbg/releases/tag/2026.05.27) | ![50,640 stars](https://img.shields.io/badge/%E2%98%85-50%2C640-f3c969?labelColor=30363d) |
+| **[angr](https://github.com/angr/angr)**<br><sub>二进制分析 / 符号执行框架</sub> | 恢复二进制控制流，用符号执行探索路径和求解约束 | <sub>2026-12-19</sub> | ![9,543 stars](https://img.shields.io/badge/%E2%98%85-9%2C543-f3c969?labelColor=30363d) |
+| **[mitmproxy](https://github.com/mitmproxy/mitmproxy)**<br><sub>HTTP/HTTPS 代理</sub> | 交互式检查或重放 HTTP(S) 请求，用 Python 脚本扩展 | <sub>2026-12-18</sub><br>[v12.3.2](https://github.com/mitmproxy/mitmproxy/releases/tag/v12.3.2) | ![47,784 stars](https://img.shields.io/badge/%E2%98%85-47%2C784-f3c969?labelColor=30363d) |
+| **[Rizin](https://github.com/rizinorg/rizin)**<br><sub>CLI / 分析框架</sub> | 用源于 radare2 的命令行框架反汇编、调试和集成分析脚本 | <sub>2026-12-19</sub><br>[v0.9.1](https://github.com/rizinorg/rizin/releases/tag/v0.9.1) | ![4,333 stars](https://img.shields.io/badge/%E2%98%85-4%2C333-f3c969?labelColor=30363d) |
+| **[wxapkg](https://github.com/wux1an/wxapkg)**<br><sub>桌面工具</sub> | 扫描、解密和解包微信小程序的 `.wxapkg` 文件 | <sub>2026-04-28</sub><br>[v2.0.0](https://github.com/wux1an/wxapkg/releases/tag/v2.0.0) | ![4,490 stars](https://img.shields.io/badge/%E2%98%85-4%2C490-f3c969?labelColor=30363d) |
 | **[zhong-wechat-wmpf-debugger](https://github.com/netz888/zhong-wechat-wmpf-debugger)**<br><sub>调试工具</sub> | 在 Windows 上为微信小程序启用 F12 调试并连接 DevTools | <sub>2026-07-18</sub><br>[v1.3.0](https://github.com/netz888/zhong-wechat-wmpf-debugger/releases/tag/v1.3.0) | ![139 stars](https://img.shields.io/badge/%E2%98%85-139-f3c969?labelColor=30363d) |
 
 ## 观察中项目
@@ -286,20 +286,20 @@ Awesome AI Reverse Engineering 收集 AI 辅助逆向工具，覆盖 JavaScript 
 | :--- | :--- | :--- | :---: |
 | **[ReArk](https://github.com/lkimuk/ReArk)**<br><sub>桌面工作站 / Agent</sub> | 在桌面检查 HarmonyOS、Android 和 iOS 软件包及设备 | <sub>2026-12-08</sub><br>[v1.3.0](https://github.com/lkimuk/ReArk/releases/tag/v1.3.0) | ![1,075 stars](https://img.shields.io/badge/%E2%98%85-1%2C075-f3c969?labelColor=30363d) |
 | **[DexDec](https://github.com/asLody/dexdec)**<br><sub>反编译器 / MCP / 桌面工作站</sub> | 按需反编译 APK/DEX 为 Java 或 Kotlin，并向 AI 共享界面上下文 | <sub>2026-08-25</sub><br>[v1.0.2](https://github.com/asLody/dexdec/releases/tag/v1.0.2) | ![144 stars](https://img.shields.io/badge/%E2%98%85-144-f3c969?labelColor=30363d) |
-| **[IDAssist](https://github.com/symgraph/IDAssist)**<br><sub>IDA AI 插件 / MCP 客户端</sub> | 在 IDA 中用语义检索查找相关内容，并接入 AI Agent | <sub>2026-12-04</sub><br>[2.4.0](https://github.com/symgraph/IDAssist/releases/tag/2.4.0) | ![920 stars](https://img.shields.io/badge/%E2%98%85-920-f3c969?labelColor=30363d) |
+| **[IDAssist](https://github.com/symgraph/IDAssist)**<br><sub>IDA AI 插件 / MCP 客户端</sub> | 在 IDA 中用语义检索查找相关内容，并接入 AI Agent | <sub>2026-12-04</sub><br>[2.4.0](https://github.com/symgraph/IDAssist/releases/tag/2.4.0) | ![922 stars](https://img.shields.io/badge/%E2%98%85-922-f3c969?labelColor=30363d) |
 | **[Cerberus RE](https://github.com/OwenPawl/cerberus-re-skill)**<br><sub>Skill / CLI / MCP</sub> | 关联 Apple 二进制的静态与运行时证据（动态分析需 macOS） | <sub>2026-08-30</sub> | ![225 stars](https://img.shields.io/badge/%E2%98%85-225-f3c969?labelColor=30363d) |
-| **[leanrea](https://github.com/aicodeking/leanrea)**<br><sub>Skill</sub> | 直接用本地 CLI 初查 Electron、原生或 .NET 程序 | <sub>2026-10-17</sub> | ![5,563 stars](https://img.shields.io/badge/%E2%98%85-5%2C563-f3c969?labelColor=30363d) |
-| **[Seep-Reverse-Lab](https://github.com/angusdevgo/Seep-Reverse-Lab)**<br><sub>工作站 / MCP / Skill</sub> | 统一管理 Android 和原生程序分析工具，记录调查与授权范围 | <sub>2026-12-07</sub><br>[v1.15.0](https://github.com/angusdevgo/Seep-Reverse-Lab/releases/tag/v1.15.0) | ![2,889 stars](https://img.shields.io/badge/%E2%98%85-2%2C889-f3c969?labelColor=30363d) |
+| **[leanrea](https://github.com/aicodeking/leanrea)**<br><sub>Skill</sub> | 直接用本地 CLI 初查 Electron、原生或 .NET 程序 | <sub>2026-10-17</sub> | ![5,578 stars](https://img.shields.io/badge/%E2%98%85-5%2C578-f3c969?labelColor=30363d) |
+| **[Seep-Reverse-Lab](https://github.com/angusdevgo/Seep-Reverse-Lab)**<br><sub>工作站 / MCP / Skill</sub> | 统一管理 Android 和原生程序分析工具，记录调查与授权范围 | <sub>2026-12-07</sub><br>[v1.15.0](https://github.com/angusdevgo/Seep-Reverse-Lab/releases/tag/v1.15.0) | ![2,895 stars](https://img.shields.io/badge/%E2%98%85-2%2C895-f3c969?labelColor=30363d) |
 | **[WinDbg MCP（第三方）](https://github.com/memoryforensics1/windbg-mcp)**<br><sub>WinDbg / MCP</sub> | 通过 MCP 接入 WinDbg 内核与用户态调试，覆盖 DbgEng 和 TTD | <sub>2026-10-07</sub> | ![48 stars](https://img.shields.io/badge/%E2%98%85-48-f3c969?labelColor=30363d) |
-| **[GhidraMCP](https://github.com/LaurieWired/GhidraMCP)**<br><sub>Ghidra 插件 / MCP</sub> | 把 Ghidra 的反编译结果和函数信息提供给 AI 客户端 | <sub>2026-10-10</sub><br>[2.0](https://github.com/LaurieWired/GhidraMCP/releases/tag/2.0) | ![12,341 stars](https://img.shields.io/badge/%E2%98%85-12%2C341-f3c969?labelColor=30363d) |
+| **[GhidraMCP](https://github.com/LaurieWired/GhidraMCP)**<br><sub>Ghidra 插件 / MCP</sub> | 把 Ghidra 的反编译结果和函数信息提供给 AI 客户端 | <sub>2026-10-10</sub><br>[2.0](https://github.com/LaurieWired/GhidraMCP/releases/tag/2.0) | ![12,351 stars](https://img.shields.io/badge/%E2%98%85-12%2C351-f3c969?labelColor=30363d) |
 | **[VortexDBG](https://github.com/carlosadrianosj/VortexDBG)**<br><sub>Android 模拟器 / MCP</sub> | 脱离设备联合模拟 Android 原生库与 DEX/Java，查看 JNI 调用 | <sub>2026-07-16</sub> | ![14 stars](https://img.shields.io/badge/%E2%98%85-14-f3c969?labelColor=30363d) |
 | **[droidsaw](https://github.com/droidsaw/droidsaw)**<br><sub>Android 反编译器 / MCP</sub> | 跨 DEX、Hermes 和 React Native 的 JS/Java 桥检查代码 | <sub>2026-06-11</sub> | ![42 stars](https://img.shields.io/badge/%E2%98%85-42-f3c969?labelColor=30363d) |
 | **[Charles MCP Server](https://github.com/heizaheiza/Charles-mcp)**<br><sub>MCP</sub> | 通过 AI 客户端查询 Charles 实时流量和历史会话 | <sub>2026-06-23</sub><br>[v3.0.3](https://github.com/heizaheiza/Charles-mcp/releases/tag/v3.0.3) | ![337 stars](https://img.shields.io/badge/%E2%98%85-337-f3c969?labelColor=30363d) |
 | **[Diaphora MCP](https://github.com/xTeardx/diaphora-mcp)**<br><sub>IDA / Diaphora / MCP</sub> | 比较 IDA 数据库，匹配函数并查看调用图变化 | <sub>2026-12-10</sub><br>[v3.0.1](https://github.com/xTeardx/diaphora-mcp/releases/tag/v3.0.1) | ![20 stars](https://img.shields.io/badge/%E2%98%85-20-f3c969?labelColor=30363d) |
-| **[Reverify](https://github.com/2akouwu/reverify)**<br><sub>MCP / CLI / 验证层</sub> | 用字节、指令和行为证据复核 AI 的二进制分析结论 | <sub>2026-09-07</sub><br>[v0.11.0](https://github.com/2akouwu/reverify/releases/tag/v0.11.0) | ![1,368 stars](https://img.shields.io/badge/%E2%98%85-1%2C368-f3c969?labelColor=30363d) |
-| **[usb-rea](https://github.com/emirmrkaljevic/usb-rea)**<br><sub>MCP / CLI</sub> | 从 USB 抓包推断设备协议，为仅有 Windows 厂商软件的设备生成驱动 | <sub>2026-12-18</sub><br>[v0.7.25](https://github.com/emirmrkaljevic/usb-rea/releases/tag/v0.7.25) | ![602 stars](https://img.shields.io/badge/%E2%98%85-602-f3c969?labelColor=30363d) |
+| **[Reverify](https://github.com/2akouwu/reverify)**<br><sub>MCP / CLI / 验证层</sub> | 用字节、指令和行为证据复核 AI 的二进制分析结论 | <sub>2026-09-07</sub><br>[v0.11.0](https://github.com/2akouwu/reverify/releases/tag/v0.11.0) | ![1,371 stars](https://img.shields.io/badge/%E2%98%85-1%2C371-f3c969?labelColor=30363d) |
+| **[usb-rea](https://github.com/emirmrkaljevic/usb-rea)**<br><sub>MCP / CLI</sub> | 从 USB 抓包推断设备协议，为仅有 Windows 厂商软件的设备生成驱动 | <sub>2026-12-19</sub><br>[v0.7.25](https://github.com/emirmrkaljevic/usb-rea/releases/tag/v0.7.25) | ![605 stars](https://img.shields.io/badge/%E2%98%85-605-f3c969?labelColor=30363d) |
 | **[Binfera](https://github.com/Karib0u/binfera)**<br><sub>桌面工作站 / Web / CLI / MCP</sub> | 在本地分析 PE、ELF 或 Mach-O，查看 capa 规则命中和版本差异 | <sub>2026-12-17</sub><br>[v1.2.0](https://github.com/Karib0u/binfera/releases/tag/v1.2.0) | ![28 stars](https://img.shields.io/badge/%E2%98%85-28-f3c969?labelColor=30363d) |
-| **[borer](https://github.com/borer-lol/borer)**<br><sub>桌面工作站 / CLI / MCP</sub> | 用 Rust 分析引擎反编译和模拟多架构函数（MCP 接口仍在迭代） | <sub>2026-12-19</sub><br>[v0.3.6](https://github.com/borer-lol/borer/releases/tag/v0.3.6) | ![54 stars](https://img.shields.io/badge/%E2%98%85-54-f3c969?labelColor=30363d) |
+| **[borer](https://github.com/borer-lol/borer)**<br><sub>桌面工作站 / CLI / MCP</sub> | 用 Rust 分析引擎反编译和模拟多架构函数（MCP 接口仍在迭代） | <sub>2026-12-19</sub><br>[v0.3.6](https://github.com/borer-lol/borer/releases/tag/v0.3.6) | ![57 stars](https://img.shields.io/badge/%E2%98%85-57-f3c969?labelColor=30363d) |
 | **[ReverseAI](https://github.com/dagoSte/reverseai)**<br><sub>CLI / MCP</sub> | 在离线容器中检查原生程序、APK 或 JS 包，并将结论定位到文件字节 | <sub>2026-11-11</sub><br>[v0.9.0](https://github.com/dagoSte/reverseai/releases/tag/v0.9.0) | ![19 stars](https://img.shields.io/badge/%E2%98%85-19-f3c969?labelColor=30363d) |
 | **[Marrow](https://github.com/utabk/marrow)**<br><sub>桌面工作站 / MCP 客户端</sub> | 在桌面查看 REA 的伪代码和函数图，并与 AI 共享会话（文档使用独立安装的 REA 6.8） | <sub>2026-11-04</sub><br>[v0.1.2](https://github.com/utabk/marrow/releases/tag/v0.1.2) | ![17 stars](https://img.shields.io/badge/%E2%98%85-17-f3c969?labelColor=30363d) |
 | **[Traceglass](https://github.com/arhanali003/traceglass)**<br><sub>Skill</sub> | 追踪功能入口和输出，比较两版构建并标注源码位置（Beta） | <sub>2026-11-06</sub><br>[v0.2.0b1](https://github.com/arhanali003/traceglass/releases/tag/v0.2.0b1) | ![6 stars](https://img.shields.io/badge/%E2%98%85-6-f3c969?labelColor=30363d) |
