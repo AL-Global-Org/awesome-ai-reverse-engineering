@@ -131,6 +131,7 @@ Awesome AI Reverse Engineering 收集 AI 辅助逆向工具，覆盖 JavaScript 
 | **[jshookmcp](https://github.com/vmoranv/jshookmcp)**<br><sub>MCP</sub> | 综合分析网页 JS、WASM 和网络流量，支持 CDP 与 AST 变换 | <sub>2026-12-22</sub><br>[release-0.4.6](https://github.com/vmoranv/jshookmcp/releases/tag/release-0.4.6) | ![2,182 stars](https://img.shields.io/badge/%E2%98%85-2%2C182-f3c969?labelColor=30363d) |
 | **[JS Reverse MCP](https://github.com/zhizhuodemao/js-reverse-mcp)**<br><sub>MCP</sub> | 在真实浏览器里定位请求参数、Cookie 和调用链 | <sub>2026-12-16</sub><br>[v5.0.0](https://github.com/zhizhuodemao/js-reverse-mcp/releases/tag/v5.0.0) | ![3,162 stars](https://img.shields.io/badge/%E2%98%85-3%2C162-f3c969?labelColor=30363d) |
 | **[JSReverser-MCP](https://github.com/NoOne-hub/JSReverser-MCP)**<br><sub>MCP / 工作流</sub> | 采集网页运行时证据，并按固定流程在本地复现 | <sub>2026-05-31</sub><br>[v2.0.4](https://github.com/NoOne-hub/JSReverser-MCP/releases/tag/v2.0.4) | ![1,073 stars](https://img.shields.io/badge/%E2%98%85-1%2C073-f3c969?labelColor=30363d) |
+| **[MartLLM](https://github.com/AL-Global-Org/martllm)**<br><sub>MCP</sub> | 把商品页或店铺页读成结构化 JSON（名称、价格、描述、最多 12 张图），适合抓取电商站点结构时先拿到现成字段；另有图像/视频生成，不做断点调试，需要预付且无免费额度。 | 2026-12 | 1 |
 
 ### JS 逆向 Skill
 

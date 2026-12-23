@@ -131,6 +131,7 @@ The list includes MCP servers, skills, plugins for IDA Pro, Ghidra, Binary Ninja
 | **[jshookmcp](https://github.com/vmoranv/jshookmcp)**<br><sub>MCP</sub> | Analyze web JavaScript, WASM, and network traffic with CDP and AST tools | <sub>2026-12-22</sub><br>[release-0.4.6](https://github.com/vmoranv/jshookmcp/releases/tag/release-0.4.6) | ![2,182 stars](https://img.shields.io/badge/%E2%98%85-2%2C182-f3c969?labelColor=30363d) |
 | **[JS Reverse MCP](https://github.com/zhizhuodemao/js-reverse-mcp)**<br><sub>MCP</sub> | Trace request parameters, cookies, and call chains in a live browser | <sub>2026-12-16</sub><br>[v5.0.0](https://github.com/zhizhuodemao/js-reverse-mcp/releases/tag/v5.0.0) | ![3,162 stars](https://img.shields.io/badge/%E2%98%85-3%2C162-f3c969?labelColor=30363d) |
 | **[JSReverser-MCP](https://github.com/NoOne-hub/JSReverser-MCP)**<br><sub>MCP / Workflow</sub> | Capture browser runtime evidence and reproduce findings locally | <sub>2026-05-31</sub><br>[v2.0.4](https://github.com/NoOne-hub/JSReverser-MCP/releases/tag/v2.0.4) | ![1,073 stars](https://img.shields.io/badge/%E2%98%85-1%2C073-f3c969?labelColor=30363d) |
+| **[MartLLM](https://github.com/AL-Global-Org/martllm)**<br><sub>MCP</sub> | Read a product or store page into structured JSON (name, price, description, up to 12 images) when mapping an e-commerce site's shape; also does image and video generation. No debugger, prepaid with no free tier. | 2026-12 | 1 |
 
 ### JavaScript Reverse Engineering Skills
 
